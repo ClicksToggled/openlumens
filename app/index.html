@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>OpenLumens: free projection mapping software in your browser</title>
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0c0c0e">
+<meta name="description" content="Free, open source projection mapping software. Fit video, photos and moving light onto walls, boxes, windows and stages with any projector. No watermark, no account, nothing to install. A simple alternative to MadMapper.">
+<link rel="canonical" href="https://clickstoggled.github.io/openlumens/">
+<meta property="og:type" content="website"><meta property="og:title" content="OpenLumens: free projection mapping in your browser"><meta property="og:description" content="Fit video, photos and moving light onto real objects with any projector. Free, open source, no watermark."><meta property="og:url" content="https://clickstoggled.github.io/openlumens/"><meta property="og:image" content="https://clickstoggled.github.io/openlumens/social.png"><meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"OpenLumens","url":"https://clickstoggled.github.io/openlumens/","description":"Free, open source projection mapping (video mapping) software that runs in the browser. Fits video, photos and moving effects onto real objects with a projector.","applicationCategory":"MultimediaApplication","operatingSystem":"Windows, or any computer with Chrome or Edge","browserRequirements":"Chrome or Edge with WebGL 2","isAccessibleForFree":true,"license":"https://opensource.org/license/mit","image":"https://clickstoggled.github.io/openlumens/social.png","sameAs":"https://github.com/ClicksToggled/openlumens","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"featureList":["Corner pinning and curved surfaces","Masks","Photos, video, camera, app windows and text","21 live effects","Scenes with crossfades","Phone remote","Sound reactive","Works offline"]}</script>
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' blob: data:; media-src 'self' blob: mediastream:; style-src 'self' 'unsafe-inline'; connect-src 'self' blob: https://0.peerjs.com wss://0.peerjs.com">
+<link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="icon-192.png"><link rel="manifest" href="app.webmanifest"><link rel="stylesheet" href="style.css"></head>
+<body class="starting">
+<section id="start" aria-label="Start">
+  <canvas id="hero" aria-hidden="true"></canvas>
+  <header><span id="startBrand"></span><span id="found" role="status"></span><a href="about.html">About and help</a></header>
+  <div class="lead"><h1>Make anything<br>a screen.</h1><p>Fit video, photos and moving light onto walls, boxes and stages with any projector.</p><div id="startBtns"></div><p id="lastwork"></p><p class="onphone">Open this page on a computer connected to a projector.</p></div>
+  <nav id="kit" aria-label="Start from a layout"></nav>
+</section>
+<canvas id="ambient" width="32" height="18" aria-hidden="true"></canvas>
+<header id="top">
+  <button type="button" class="brand" id="home" title="Back to the start screen"><svg viewBox="0 0 32 32" aria-hidden="true"><path class="glow" d="M4 7 27 4 24 26 8 23z"/><path class="face" d="M5 8 27 5 24.5 26 8 23.5z"/><path class="line" d="M17 6.4 5 8l3 15.5L24.5 26l1.3-11"/><g class="dots4"><circle cx="5" cy="8" r="2.6"/><circle cx="27" cy="5" r="2.6"/><circle cx="24.5" cy="26" r="2.6"/><circle cx="8" cy="23.5" r="2.6"/></g></svg><b>OpenLumens</b></button>
+  <div class="bar" id="project"></div><span id="status" role="status"></span>
+  <div class="bar right" id="outputBar"></div>
+</header>
+<aside id="library" class="panel" aria-label="Pictures and effects">
+  <h2>Your pictures</h2><div id="adds"></div><div class="items" id="own"></div><h2>Moving effects</h2><div class="items" id="fx"></div>
+</aside>
+<main id="stage">
+  <div id="sheet"><img id="ref" alt="" hidden><canvas id="gl"></canvas></div>
+  <canvas id="over" tabindex="0" aria-label="Projector picture. Drag the corners of a shape. Arrow keys move the chosen corner."></canvas>
+  <div id="tools" class="glass" role="toolbar" aria-label="Add a shape"></div>
+  <div id="tip" class="glass" role="status"></div>
+  <section id="guide" class="glass" aria-label="First steps" inert></section>
+</main>
+<aside id="side" class="panel" aria-label="Settings"><div id="sidehead"></div><div id="shapes" aria-label="Shapes"></div><div id="settings"></div></aside>
+<footer id="scenes" class="panel" aria-label="Scenes"><div id="scenelist"></div><div id="scenectl"></div></footer>
+<div id="toast" role="alert"></div>
+<dialog id="sheetbox"></dialog>
+<div id="small"><b>OpenLumens needs a bigger screen</b><p>Open it on a computer with a projector connected. This phone can be the remote: choose “Phone remote” on the computer.</p></div>
+<input type="file" id="pick" multiple hidden>
+<script type="module" src="app.js"></script>
+</body></html>

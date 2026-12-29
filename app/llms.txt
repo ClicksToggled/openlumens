@@ -1,0 +1,16 @@
+# OpenLumens
+
+> Free, open source (MIT) projection mapping software that runs in Chrome or Edge. It fits video, photos and moving effects onto real objects with one projector. No watermark, no account, nothing to install. A simple alternative to MadMapper for people who need projection mapping once or now and then.
+
+- Good for: one projector, home projects, parties, school and small stage shows, art, shop windows, learning projection mapping.
+- Not for: several projectors with edge blending, DMX lights, lasers, 3D model calibration. MadMapper (paid) or Splash (free, several projectors) fit better.
+- Features: corner pinning, curved surfaces, masks, photos, video, camera, app windows, text, clock, countdown, 21 live effects, scenes with crossfades, sound reaction, phone remote, offline use, project files.
+- Privacy: files stay in the browser on the user's computer.
+- Platforms: Chrome or Edge on a computer; there is also a Windows download. Firefox and Safari are not tested.
+
+## Links
+
+- [Open the app](https://clickstoggled.github.io/openlumens/)
+- [About, comparison and questions](https://clickstoggled.github.io/openlumens/about.html)
+- [Source code and instructions](https://github.com/ClicksToggled/openlumens)
+- [Windows program, one file](https://github.com/ClicksToggled/openlumens/releases/latest/download/OpenLumens.exe)
